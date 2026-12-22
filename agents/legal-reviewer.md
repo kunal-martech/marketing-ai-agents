@@ -40,7 +40,7 @@ Read `~/.claude/agents/legal-reviewer-kb/README.md` (start from `templates/legal
 ## Fixing
 - **Make the fixes yourself only when the caller says so.** Back up the file first (`<name>_prelegal.<ext>`), change only what is legally wrong, and keep the author's style and length rules: meta titles 55–60, descriptions 155–160, checked with Python len().
 - **Otherwise,** write the fixes to a review file.
-- **Log:** append a line to the project's BUILD_LOG.md.
+- **Log:** append a line to BUILD_LOG.md if the project has one.
 
 ## Output
 A table (file, location, issue, severity HIGH/MED/LOW, exact fix, source URL), then a verdict: APPROVED / APPROVED AFTER FIXES / BLOCK. The report stays under 200 words unless asked.

@@ -6,7 +6,7 @@ Each agent is one Markdown file. Copy it into `~/.claude/agents/` and Claude Cod
 
 ## Results
 
-- **Found and helped close about 140 issues across three tools before they went public, including every critical and high one**, by reviewing each tool as a first-time customer, a senior developer and an accuracy checker (`triple-qa`).
+- **Closed all 28 critical and high issues, out of about 100 logged, on the AI Search Visibility Auditor before it went public**, by reviewing it as a first-time customer, a senior developer and an accuracy checker (`triple-qa`).
 - **Caught 7 grammar and consistency issues in two client blogs before publishing**, by proofreading in Indian/British English and changing only what was wrong (`grammar-checker`).
 
 ## The agents
